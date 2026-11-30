@@ -1,9 +1,9 @@
 # platforms: linux/amd64,linux/arm64
 # renovate: datasource=docker depName=cryptpad/cryptpad versioning=loose extractVersion=^version-(?<version>.*)$
-# app_version: 2026.10.1
+# app_version: 2026.10.2
 # revision: 1
 # description: CryptPad with SSO plugin preinstalled
-FROM  cryptpad/cryptpad:version-2026.10.1@sha256:b1129d954692e9b8a7d198e79d3080d3627051c95137bbf41a7d2683aa53305d
+FROM  cryptpad/cryptpad:version-2026.10.2@sha256:c5c4104eaa39e11382ea3151c3c90a5533fafa277971b0db6f6c98987477b408
 
 # renovate: datasource=github-tags depName=cryptpad/sso
 ARG   CRYPTPAD_SSO_PLUGIN_VERSION="1.0.0"
