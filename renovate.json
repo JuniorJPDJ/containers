@@ -38,19 +38,6 @@
       "groupName": "OS Packages"
     },
     {
-      "description": "Disable Docker digest pinning for regex managers",
-      "matchManagers": [
-        "custom.regex"
-      ],
-      "matchDatasources": [
-        "docker"
-      ],
-      "matchFileNames": [
-        "containers/*/*"
-      ],
-      "pinDigests": false
-    },
-    {
       "description": "Update container revisions",
       "matchFileNames": [
         "containers/*/*"
