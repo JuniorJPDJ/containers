@@ -1,18 +1,18 @@
 # platforms: linux/amd64,linux/arm64,linux/arm/v7,linux/386,linux/ppc64le,linux/s390x
 # renovate: datasource=docker depName=nextcloud extractVersion=^(?<version>.*)-fpm-alpine$
 # app_version: 34.0.6
-# revision: 1
+# revision: 2
 # description: Nextcloud fpm alpine image with addons (ffmpeg, smb support, imap support)
 FROM  nextcloud:34.0.6-fpm-alpine@sha256:adfd49ac06e34a06f87eaa86f2791d5ee66e5a8a0c69cc3a9f3e652768a90d77
 
 # renovate: datasource=repology depName=alpine_3_24/ffmpeg versioning=loose
 ARG   FFMPEG_VERSION="8.1.4-r0"
 # renovate: datasource=repology depName=alpine_3_24/samba-client versioning=loose
-ARG   SAMBA_VERSION="4.23.8-r0"
+ARG   SAMBA_VERSION="4.23.14-r0"
 # renovate: datasource=repology depName=alpine_3_24/imap-dev versioning=loose
 ARG   IMAP_VERSION="2007f-r16"
 # renovate: datasource=repology depName=alpine_3_24/krb5-dev versioning=loose
-ARG   KRB5_VERSION="1.22.3-r0"
+ARG   KRB5_VERSION="1.22.4-r0"
 # renovate: datasource=repology depName=alpine_3_24/openssl-dev versioning=loose
 ARG   OPENSSL_VERSION="3.5.10-r0"
 
