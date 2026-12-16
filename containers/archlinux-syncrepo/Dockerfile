@@ -2,7 +2,7 @@
 # app_version: 1.0.0
 # revision: 46
 # description: Arch Linux syncrepo mirror synchronization script
-FROM        alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS patch
+FROM        alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS patch
 
 ARG         SYNCREPO_VERSION=4fe427a2
 
@@ -19,13 +19,13 @@ RUN         patch /syncrepo /syncrepo.patch
 
 
 
-FROM        alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM        alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
-# renovate: datasource=repology depName=alpine_3_24/rsync versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/rsync versioning=loose
 ARG         RSYNC_VERSION="3.5.2-r1"
-# renovate: datasource=repology depName=alpine_3_24/curl versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/curl versioning=loose
 ARG         CURL_VERSION="8.23.0-r0"
-# renovate: datasource=repology depName=alpine_3_24/bash versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/bash versioning=loose
 ARG         BASH_VERSION="5.3.9-r1"
 
 
