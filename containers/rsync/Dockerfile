@@ -5,7 +5,7 @@
 # description: Rsync running in cron, with ability to be just used as rsync when running with overwritten command
 FROM  alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
-# renovate: datasource=repology depName=alpine_3_24/rsync versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/rsync versioning=loose
 ARG   RSYNC_VERSION="3.5.2-r1"
 
 
