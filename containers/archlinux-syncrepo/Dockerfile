@@ -1,6 +1,6 @@
 # platforms: linux/amd64,linux/386,linux/arm64,linux/arm/v7,linux/arm/v6,linux/ppc64le,linux/s390x
 # app_version: 1.0.0
-# revision: 46
+# revision: 47
 # description: Arch Linux syncrepo mirror synchronization script
 FROM        alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS patch
 
@@ -24,9 +24,9 @@ FROM        alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe
 # renovate: datasource=repology depName=alpine_3_25/rsync versioning=loose
 ARG         RSYNC_VERSION="3.5.2-r1"
 # renovate: datasource=repology depName=alpine_3_25/curl versioning=loose
-ARG         CURL_VERSION="8.23.0-r0"
+ARG         CURL_VERSION="8.24.0-r0"
 # renovate: datasource=repology depName=alpine_3_25/bash versioning=loose
-ARG         BASH_VERSION="5.3.9-r1"
+ARG         BASH_VERSION="5.3.9-r2"
 
 
 ENV         TARGETDIR=out
