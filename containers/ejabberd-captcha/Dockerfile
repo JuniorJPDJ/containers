@@ -1,9 +1,9 @@
 # platforms: linux/amd64
 # renovate: datasource=docker depName=ejabberd/ecs
-# app_version: 26.07
+# app_version: 26.12
 # revision: 1
 # description: Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server) with captcha scripts support and replacement of placeholders in config file with environment variables
-FROM        ejabberd/ecs:26.07@sha256:3d120adff1ba1f2993d1ededed6c1eb7f5f6d9c9ad645d32b3e505e8dedeec35
+FROM        ejabberd/ecs:26.12@sha256:9a9f5a7106723f0a259da649c4319c2bcc39fe163e1c0751be7f629e04469641
 
 # renovate: datasource=repology depName=alpine_3_22/imagemagick versioning=loose
 ARG         IMAGEMAGICK_VERSION="7.1.2.15-r0"
